@@ -8,6 +8,12 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
-    setupFiles: './src/setupTests.ts'
+    setupFiles: './src/setupTests.ts',
+    coverage: {
+      provider: 'v8',
+      include: ['src/services/**/*.ts'],
+      exclude: ['src/services/db.ts'],
+      reporter: ['text', 'json', 'html']
+    }
   }
 })
