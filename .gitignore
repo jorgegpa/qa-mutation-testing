@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Stryker and Test Coverage
+.stryker-tmp
+reports
+coverage
